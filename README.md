@@ -1,6 +1,6 @@
-# PS4 Host (9.00 - 14.04)
+# PS4 Host (9.00 - 14.05)
 
-Static WebKit jailbreak host for **PS4 9.00 - 14.04** loading **GoldHEN v2.4b19**, with offline AppCache support.
+Static WebKit jailbreak host for **PS4 9.00 - 14.05** loading **GoldHEN v2.4b19** (9.00 - 14.04) and **GoldHEN v2.4b19.3** (14.05), with offline AppCache support.
 
 ## Live Host
 
@@ -10,7 +10,7 @@ https://x-f1reball-x.github.io/ps4-jb/
 2. Open the link above in the PS4 browser.
 3. Press **Start** and wait for GoldHEN to load.
 
-After the first load, files are cached offline automatically.
+After the first load, files are cached offline automatically. On 14.05, turning off internet after caching finishes in 8-9 seconds (online takes 83 seconds).
 
 ## PS4 Pro
 
@@ -26,7 +26,8 @@ On 9.00 - 14.02, PS4 Pro uses a different exploit path: the Wobkot chain with th
 
 - **ufm42** - Wobkot (9.00 - 14.02)
 - **saudid0s / SaudiDos** - 14.04 exploit
-- **Mansour** - 14.04 kernel work
+- **Mansour (mansoor0x)** - 14.04 kernel work & 14.05 exploit
+- **THE GAMING MASTER (gm13j)** - 14.05 host files
 - **SiSTR0 / GoldHEN team** - GoldHEN
 - **X-F1REBALL-X** - host & UI
 
