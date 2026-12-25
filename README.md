@@ -4,15 +4,15 @@ Static WebKit jailbreak host for **PS4 9.00 - 14.05** loading **GoldHEN v2.4b19*
 
 ## Live Host
 
-https://x-f1reball-x.github.io/ps4-jb/
+https://ps4a.github.io/ps4-jb/
 
 1. Power on the console (not Rest Mode).
 2. Open the link above in the PS4 browser.
-3. Press **Start** and wait for GoldHEN to load.
+3. On a supported firmware, the host starts automatically after the offline cache is ready; no **Start** press is required.
 
 After the first load, files are cached offline automatically.
 
-**14.05 offline tip:** Caching the main page alone is not enough. Press **Start** once while online so the 14.05 page caches too, then exit and turn off internet. Offline runs finish in 7-9 seconds (online takes 83 seconds).
+**14.05 offline tip:** Open the host while online for the first run and let the automatic chain finish so the 14.05 page and its assets are cached. Then exit and turn off internet. Offline runs finish in 7-9 seconds (online takes 83 seconds).
 
 ## PS4 Pro
 
