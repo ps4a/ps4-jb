@@ -10,7 +10,9 @@ https://x-f1reball-x.github.io/ps4-jb/
 2. Open the link above in the PS4 browser.
 3. Press **Start** and wait for GoldHEN to load.
 
-After the first load, files are cached offline automatically. On 14.05, turning off internet after caching finishes in 8-9 seconds (online takes 83 seconds).
+After the first load, files are cached offline automatically.
+
+**14.05 offline tip:** Caching the main page alone is not enough. Press **Start** once while online so the 14.05 page caches too, then exit and turn off internet. Offline runs finish in 7-9 seconds (online takes 83 seconds).
 
 ## PS4 Pro
 
@@ -25,7 +27,7 @@ On 9.00 - 14.02, PS4 Pro uses a different exploit path: the Wobkot chain with th
 ## Credits
 
 - **ufm42** - Wobkot (9.00 - 14.02)
-- **saudid0s / SaudiDos** - 14.04 exploit
+- **SaudiDos** - 14.04 exploit
 - **Mansour (mansoor0x)** - 14.04 kernel work & 14.05 exploit
 - **THE GAMING MASTER (gm13j)** - 14.05 host files
 - **SiSTR0 / GoldHEN team** - GoldHEN
